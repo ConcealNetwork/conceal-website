@@ -25,14 +25,14 @@ const teamMembers: TeamMember[] = [
     },
   },
   {
-    name: 'Taegus',
+    name: 'Acktarius',
     role: 'Head of Development',
-    image: '/images/teampage/Taegus.png',
+    image: '/images/teampage/Acktarius.png',
     description:
-      'I got involved with crypto in 2018. Came for the money, and stayed for the vision of Satoshi. You could say I am a true believer now. Found out about Conceal in 2019 and instantly fell in love with it. I have been helping ever since.Other than that I have finished university for computer science and have over 20 years of development experience. My passion now is advocating decentralization and privacy.',
+      "I joined Conceal mid 2021, having a very keen interest for its unique privacy features. I 'm very excited to bring my experience as R&D engineer and time spent programming as a hobby, to this community of talented, discreet, passionate and dedicated people.",
     socials: {
-      github: 'https://github.com/taeguscromis',
-      twitter: 'https://x.com/Taegus1',
+      github: 'https://github.com/Acktarius',
+      twitter: 'https://x.com/xchaps',
     },
   },
   {
@@ -66,7 +66,17 @@ const teamMembers: TeamMember[] = [
       twitter: 'https://twitter.com/CryptolordTG',
     },
   },
-
+  {
+    name: 'Taegus',
+    role: 'Developer',
+    image: '/images/teampage/Taegus.png',
+    description:
+      'I got involved with crypto in 2018. Came for the money, and stayed for the vision of Satoshi. You could say I am a true believer now. Found out about Conceal in 2019 and instantly fell in love with it. I have been helping ever since.Other than that I have finished university for computer science and have over 20 years of development experience. My passion now is advocating decentralization and privacy.',
+    socials: {
+      github: 'https://github.com/taeguscromis',
+      twitter: 'https://x.com/Taegus1',
+    },
+  },
   {
     name: 'bomb-on',
     role: 'Developer',
@@ -94,28 +104,6 @@ const teamMembers: TeamMember[] = [
     socials: {
       github: 'https://github.com/nullcryptodev',
       twitter: 'https://x.com/_nullcrypto',
-    },
-  },
-  {
-    name: 'Acktarius',
-    role: 'Developer',
-    image: '/images/teampage/Acktarius.png',
-    description:
-      "I came late to the cryptocurrency world and joined Conceal mid 2021, having a very keen interest for its unique privacy features. I 'm very excited to bring my experience as R&D engineer and time spent programming as a hobby, to this community of talented, discreet, passionate and dedicated people.",
-    socials: {
-      github: 'https://github.com/Acktarius',
-      twitter: 'https://x.com/xchaps',
-    },
-  },
-  {
-    name: 'AxVultis',
-    role: 'Developer',
-    image: '/images/teampage/AxVultis.png',
-    description:
-      'I discovered Conceal in 2019 and joined the team in 2020 as a developer. I am contributing to this decentralized privacy focused project since then. I am a true defender of open source software.',
-    socials: {
-      github: 'https://github.com/AxVultis',
-      twitter: 'https://x.com/AxVultis',
     },
   },
 ];
