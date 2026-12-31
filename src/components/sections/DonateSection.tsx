@@ -18,48 +18,14 @@ const donationAddresses: DonationAddress[] = [
     name: 'Conceal (CCX)',
     icon: '/icons/ccx.svg',
     address:
-      'ccx7Mi9osGEiPkJ8Eq9ajfFFipavENjJ92Gf4xCmu4KXiExSjcWoSefCQYtcA2BUrTPjrMY5pssgMNPRxaR1DXtj3TvTJG6LRo',
-  },
-  {
-    id: '4c1d510bda3b4ceaa8d67ffad8404a63',
-    name: 'Bitcoin (BTC)',
-    icon: '/icons/btc.svg',
-    address: 'bc1qsms9qapuja6zdp7v6cysznj229nhlezg98f7lr',
+      'ccx7V4LeUXy2eZ9waDXgsLS7Uc11e2CpNSCWVdxEqSRFAm6P6NQhSb7XMG1D6VAZKmJeaJP37WYQg84zbNrPduTX2whZ5pacfj',
   },
   {
     id: '85b860038c734fe29a5c778e20b5a1c9',
     name: 'Monero (XMR)',
     icon: '/icons/xmr.svg',
     address:
-      '89Uw4SfFTTm1kcyP5ZhYwCgvMvvmLvM1nfWVxqVTpDqYMjHpwfK3ryaLNeTFk4kjScFoSip5T2TgdGAithV4GUo5Ga9FcRL',
-  },
-  {
-    id: '93435cc42a4d4b93b4905b7033d628e8',
-    name: 'Ethereum (ETH)',
-    icon: '/icons/eth.svg',
-    address: '0x926e2b68a27426C2c26Ac7F98D40EB36939Bd815',
-    network: 'Polygon',
-  },
-  {
-    id: '3d3cde8ef09e401cb407a202908d0167',
-    name: 'Tether (USDT)',
-    icon: '/icons/usdt.svg',
-    address: '0x926e2b68a27426C2c26Ac7F98D40EB36939Bd815',
-    network: 'Polygon',
-  },
-  {
-    id: '5bc886b7adbf45b593c6a8c8f017fa61',
-    name: 'USD (USDC)',
-    icon: '/icons/usdc.svg',
-    address: '0x926e2b68a27426C2c26Ac7F98D40EB36939Bd815',
-    network: 'Polygon',
-  },
-  {
-    id: '27c4aa0415ab40e5978579bf7540bfbe',
-    name: 'Dai (DAI)',
-    icon: '/icons/dai.svg',
-    address: '0x926e2b68a27426C2c26Ac7F98D40EB36939Bd815',
-    network: 'Polygon',
+      '8AC22ouPQW939ErUXeezVWPNCsLZBw2oCWdHPmwipvNuF8MNuFUcN6obMQ7vQYVXzYQTq5dJn87PcRaxk5z3uT2TLHjPJS2',
   },
 ];
 
@@ -237,7 +203,7 @@ export function DonateSection() {
             </h4>
           </AnimatedElement>
 
-          <div className="bg-[#194652] rounded-lg overflow-hidden">
+          <div className="bg-[#24221e] border border-[#3a3631] rounded-lg overflow-hidden">
             <div className="w-full">
               {donationAddresses.map((donation) => (
                 <DonationRow key={donation.id} donation={donation} />
