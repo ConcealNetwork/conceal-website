@@ -52,12 +52,13 @@ const labsProjects: LabProject[] = [
     labelToDownload: null,
     downloads: null,
     labeltodocument: 'Read the Substack article.',
-    documentlink: 'https://concealnetwork.substack.com/p/clarity-another-path-for-ccx-holders?r=85f80j',
+    documentlink:
+      'https://concealnetwork.substack.com/p/clarity-another-path-for-ccx-holders?r=85f80j',
     documenttype: 'article',
     imagePattern: 'clarity',
     linktoscreenshotfolder: '/images/labs/clarity',
     imageCount: 2,
-    imageExtension: 'png'
+    imageExtension: 'png',
   },
   {
     id: 'getnowhere',
@@ -74,7 +75,7 @@ const labsProjects: LabProject[] = [
     imagePattern: 'getnowhere',
     linktoscreenshotfolder: '/images/labs/getnowhere',
     imageCount: 3,
-    imageExtension: 'png'
+    imageExtension: 'png',
   },
   {
     id: 'authenticator',
@@ -396,7 +397,9 @@ export function LabsSection() {
             </div>
             <div className="order-1 lg:order-2 pl-0 lg:pl-12">
               <AnimatedElement types={['fadeIn']} triggerImmediately={false}>
-                <h2 className="text-3xl uppercase text-[var(--color1)] mb-6">Get support from us</h2>
+                <h2 className="text-3xl uppercase text-[var(--color1)] mb-6">
+                  Get support from us
+                </h2>
               </AnimatedElement>
               <AnimatedElement types={['fadeIn']} triggerImmediately={false}>
                 <p className="text-[1.7rem] text-[#757575] mb-4">
@@ -427,8 +430,8 @@ export function LabsSection() {
               </AnimatedElement>
               <AnimatedElement types={['fadeIn']} triggerImmediately={false}>
                 <p className="text-[1.7rem] text-[#757575] mb-4">
-                  Selected projects — whether funded, promoted, or showcased — can be listed here
-                  on our website.
+                  Selected projects — whether funded, promoted, or showcased — can be listed here on
+                  our website.
                 </p>
               </AnimatedElement>
             </div>
@@ -440,9 +443,7 @@ export function LabsSection() {
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-8">
             <div className="lg:col-span-1">
               <AnimatedElement types={['fadeIn']} triggerImmediately={false}>
-                <SectionHeading
-                  title={<span data-tkey="labsProjectsTitle">Projects</span>}
-                />
+                <SectionHeading title={<span data-tkey="labsProjectsTitle">Projects</span>} />
               </AnimatedElement>
             </div>
             <div className="lg:col-span-2">
